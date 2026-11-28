@@ -1,0 +1,177 @@
+Script started on Fri Nov 27 23:16:32 2026
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun run dev[?2004l
+[0m[2m[35m$[0m [2m[1mnext dev[0m
+[33m[1m⚠[22m[39m Port 3000 is in use by process 95577, using available port 3001 instead.
+[1m[38;2;173;127;168m▲ Next.js 16.4.6[39m[22m (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.29.249:3001
+[32m[1m✓[22m[39m Ready in 154ms
+[32m[1m✓[22m[39m Running next.config.ts took 13ms
+[31m[1m⨯[22m[39m Another [36mnext dev[39m server is already running.
+
+- Local:        [36mhttp://localhost:3000[39m
+- PID:          95577
+- Dir:          /Users/amanverma/Gen_AI cohot/chai-gpt
+- Log:          .next/dev/logs/next-development.log
+
+You can access the existing server at [36mhttp://localhost:3000[39m,
+or run [36mkill 95577[39m to stop it and start a new one.
+[?25h
+[0m[31merror[0m[2m:[0m script [1m"dev"[0m exited with code 1[0m
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hddev[?2004l
+zsh: command not found: dev
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun run dev[?2004l
+[0m[2m[35m$[0m [2m[1mnext dev[0m
+[33m[1m⚠[22m[39m Port 3000 is in use by process 95633, using available port 3001 instead.
+[1m[38;2;173;127;168m▲ Next.js 16.4.6[39m[22m (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.29.249:3001
+[32m[1m✓[22m[39m Ready in 228ms
+[32m[1m✓[22m[39m Running next.config.ts took 16ms
+[31m[1m⨯[22m[39m Another [36mnext dev[39m server is already running.
+
+- Local:        [36mhttp://localhost:3000[39m
+- PID:          95633
+- Dir:          /Users/amanverma/Gen_AI cohot/chai-gpt
+- Log:          .next/dev/logs/next-development.log
+
+You can access the existing server at [36mhttp://localhost:3000[39m,
+or run [36mkill 95633[39m to stop it and start a new one.
+[?25h
+[0m[31merror[0m[2m:[0m script [1m"dev"[0m exited with code 1[0m
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004h[7mkill 95633[27m[10D[27mk[27mi[27ml[27ml[27m [27m9[27m5[27m6[27m3[27m3[?2004l
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun run dev[?2004l
+[0m[2m[35m$[0m [2m[1mnext dev[0m
+[1m[38;2;173;127;168m▲ Next.js 16.4.6[39m[22m (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.249:3000
+[32m[1m✓[22m[39m Ready in 154ms
+[32m[1m✓[22m[39m Running next.config.ts took 14ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  [1m✓[22m agentFeedback
+
+ GET / [32m200[39m in 152ms[2m (next.js: 83ms, application-code: 69ms)[22m
+ GET /sw.js [33m404[39m in 39ms[2m (next.js: 20ms, application-code: 19ms)[22m
+ GET / [32m200[39m in 21ms[2m (next.js: 1.2ms, application-code: 20ms)[22m
+ GET /sw.js [33m404[39m in 33ms[2m (next.js: 7ms, application-code: 26ms)[22m
+ GET / [32m200[39m in 26ms[2m (next.js: 1.2ms, application-code: 25ms)[22m
+ GET /sw.js [33m404[39m in 32ms[2m (next.js: 6ms, application-code: 26ms)[22m
+ GET / [32m200[39m in 25ms[2m (next.js: 1.2ms, application-code: 24ms)[22m
+ GET /sw.js [33m404[39m in 31ms[2m (next.js: 5ms, application-code: 25ms)[22m
+ GET / [32m200[39m in 25ms[2m (next.js: 1.3ms, application-code: 24ms)[22m
+ GET /sw.js [33m404[39m in 33ms[2m (next.js: 5ms, application-code: 28ms)[22m
+ GET / [32m200[39m in 26ms[2m (next.js: 1.6ms, application-code: 25ms)[22m
+http://localhost:3000                      GET / [32m200[39m in 27ms[2m (next.js: 1.3ms, application-code: 26ms)[22m
+ GET / [32m200[39m in 26ms[2m (next.js: 1.4ms, application-code: 25ms)[22m
+^C[?25h
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun run dev[?2004l
+[0m[2m[35m$[0m [2m[1mnext dev[0m
+[1m[38;2;173;127;168m▲ Next.js 16.4.6[39m[22m (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.249:3000
+[32m[1m✓[22m[39m Ready in 180ms
+[32m[1m✓[22m[39m Running next.config.ts took 15ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  [1m✓[22m agentFeedback
+
+ GET / [32m200[39m in 155ms[2m (next.js: 85ms, application-code: 70ms)[22m
+ GET / [32m200[39m in 33ms[2m (next.js: 1.5ms, application-code: 32ms)[22m
+ GET / [32m200[39m in 29ms[2m (next.js: 1.6ms, application-code: 27ms)[22m
+ GET / [32m200[39m in 27ms[2m (next.js: 2.0ms, application-code: 25ms)[22m
+ GET / [32m200[39m in 28ms[2m (next.js: 1.5ms, application-code: 27ms)[22m
+ GET / [32m200[39m in 20ms[2m (next.js: 0.9ms, application-code: 19ms)[22m
+ GET / [32m200[39m in 24ms[2m (next.js: 1.6ms, application-code: 22ms)[22m
+[33m[1m⚠[22m[39m Blocked cross-origin request to Next.js dev resource /_next/hmr from "192.168.29.249".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['192.168.29.249'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / [32m200[39m in 21ms[2m (next.js: 0.8ms, application-code: 20ms)[22m
+ GET / [32m200[39m in 15ms[2m (next.js: 0.5ms, application-code: 15ms)[22m
+ GET / [32m200[39m in 28ms[2m (next.js: 1.2ms, application-code: 27ms)[22m
+[32m[1m✓[22m[39m Compiled in 285ms
+ GET / [32m200[39m in 14ms[2m (next.js: 3ms, application-code: 11ms)[22m
+[36m[browser][39m In HTML, <button> cannot be a descendant of <button>.
+This will cause a hydration error.
+
+  ...
+    <SegmentViewNode type="page" pagePath="page.tsx">
+      <SegmentTrieNode>
+      <Home>
+        <div>
+          <h1>
+          <ModeToggle>
+            <DropdownMenu>
+              <MenuRoot data-slot="dropdown-menu">
+                <MenuRootInternal data-slot="dropdown-menu">
+                  <FloatingTree externalTree={{nodesRef:{...}, ...}}>
+                    <DropdownMenuTrigger>
+                      <MenuTrigger data-slot="dropdown-m...">
+>                       <button
+>                         type="button"
+>                         onClick={function}
+>                         onMouseDown={function}
+>                         onKeyDown={function}
+>                         onKeyUp={function}
+>                         onPointerDown={function}
+>                         tabIndex={0}
+>                         disabled={false}
+>                         onFocus={function}
+>                         onPointerEnter={function}
+>                         aria-haspopup="menu"
+>                         aria-expanded={false}
+>                         aria-controls={undefined}
+>                         id="base-ui-_r_3_"
+>                         data-slot="dropdown-menu-trigger"
+>                         ref={function}
+>                       >
+                          <Button variant="outline" size="icon">
+                            <Button data-slot="button" className={"group/bu..."}>
+>                             <button
+>                               type="button"
+>                               onClick={function}
+>                               onMouseDown={function}
+>                               onKeyDown={function}
+>                               onKeyUp={function}
+>                               onPointerDown={function}
+>                               tabIndex={0}
+>                               disabled={false}
+>                               data-slot="button"
+>                               ref={function}
+>                               className={"group/button inline-flex shrink-0 items-center justify-center rounded-lg ..."}
+>                             >
+                    ...
+    ...
+ 
+[36m[browser][39m <button> cannot contain a nested <button>.
+See this log for the ancestor stack trace. 
+ GET / [32m200[39m in 64ms[2m (next.js: 1.2ms, application-code: 62ms)[22m
+ GET / [32m200[39m in 14ms[2m (next.js: 0.6ms, application-code: 13ms)[22m
+ GET / [32m200[39m in 26ms[2m (next.js: 1.5ms, application-code: 25ms)[22m
+[32m[1m✓[22m[39m Compiled in 49ms
+[32m[1m✓[22m[39m Compiled in 41ms
+ GET / [32m200[39m in 11ms[2m (next.js: 1.0ms, application-code: 10ms)[22m
+ GET / [32m200[39m in 30ms[2m (next.js: 1.1ms, application-code: 29ms)[22m
+ GET / [32m200[39m in 39ms[2m (next.js: 3ms, application-code: 35ms)[22m
+ GET / [32m200[39m in 30ms[2m (next.js: 1.5ms, application-code: 29ms)[22m
+ GET / [32m200[39m in 27ms[2m (next.js: 3ms, application-code: 24ms)[22m
+ GET / [32m200[39m in 14ms[2m (next.js: 0.4ms, application-code: 14ms)[22m
+^C[?25h
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004h[7mbun add @tanstack[7m/[7mreact-query[27m[K[A[34C[27mb[27mu[27mn[27m [27ma[27md[27md[27m [27m@[27mt[27ma[27mn[27ms[27mt[27ma[27mc[27mk/[27mr[27me[27ma[27mc[27mt[27m-[27mq[27mu[27me[27mr[27my[?2004l
+[0m[1mbun add [0m[2mv1.4.5 (a7733435c)[0m
+  🔍 Resolving [1/1] [23D[0K  🚚 @tanstack/react-query [7/7] [35D[0K  🚚 @tanstack/query-core [9/8] [34D[0K  🔒 Saving lockfile... [26D[0K
+[0m[32minstalled[0m [1m@tanstack/react-query[0m[2m@5.108.4[0m
+
+[32m2[0m packages[0m installed [0m[2m[[1m725.00ms[0m[2m][0m[0m
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hcclear[?2004l
+[3J[H[2J[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004h
