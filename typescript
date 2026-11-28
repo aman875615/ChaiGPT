@@ -308,4 +308,485 @@ Please make sure your database server is running at `ep-delicate-wildflower-bedm
 [3J[H[2J[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbuns prisma g migra [Ktte dev[?2004l
 zsh: command not found: buns
 [1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hcclear[?2004l
-[3J[H[2J[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004h
+[3J[H[2J[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hccleat r[?2004l
+[3J[H[2J[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun add @clerk/ne [Kxxtjs[?2004l
+[0m[2m[[1m0.44ms[0m[2m][0m [2m".env"[0m
+[0m[1mbun add [0m[2mv1.4.5 (a7733435c)[0m
+  🔍 Resolving [1/1] [23D[0K  🔍 @clerk/nextjs [2/2] [27D[0K  🚚 server-only [6/10] [26D[0K  🚚 @clerk/nextjs [8/11] [28D[0K  🚚 @clerk/nextjs [9/11] [28D[0K  🔍 @clerk/backend [10/12] [30D[0K  🔍 standardwebhooks [12/14] [32D[0K  🚚 @clerk/react [20/21] [28D[0K  🔍 @clerk/shared [22/22] [29D[0K  🔍 glob-to-regexp [24/28] [30D[0K  🚚 standardwebhooks [34/37] [32D[0K  🚚 fast-sha256 [37/39] [27D[0K  🚚 @clerk/shared [39/40] [29D[0K  🚚 @clerk/shared [40/40] [29D[0K  🚚 @clerk/backend [41/41] [30D[0K  🚚 @clerk/backend [42/41] [30D[0K  🔒 Saving lockfile... [26D[0K
+[0m[32minstalled[0m [1m@clerk/nextjs[0m[2m@7.10.10[0m
+
+[32m12[0m packages[0m installed [0m[2m[[1m4.46s[0m[2m][0m[0m
+Removed: [36m1[0m
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hcclear[?2004l
+[3J[H[2J[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun run dev[?2004l
+[0m[2m[35m$[0m [2m[1mnext dev[0m
+[1m[38;2;173;127;168m▲ Next.js 16.4.6[39m[22m (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.249:3000
+- Environments: .env
+[32m[1m✓[22m[39m Ready in 226ms
+[32m[1m✓[22m[39m Running next.config.ts took 53ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  [1m✓[22m agentFeedback
+
+^C[?25h
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun ru n dev       b  bbun run dev[?2004l
+[0m[2m[35m$[0m [2m[1mnext dev[0m
+[1m[38;2;173;127;168m▲ Next.js 16.4.6[39m[22m (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.249:3000
+- Environments: .env
+[32m[1m✓[22m[39m Ready in 189ms
+[32m[1m✓[22m[39m Running next.config.ts took 15ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  [1m✓[22m agentFeedback
+
+[33m[1m⚠[22m[39m Blocked cross-origin request to Next.js dev resource /_next/hmr from "192.168.29.249".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['192.168.29.249'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+ GET / [33m404[39m in 205ms[2m (next.js: -40.0ms, proxy.ts: 204ms, application-code: 41ms)[22m
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[33m[1m⚠[22m[39m Blocked cross-origin request to Next.js dev resource /__nextjs_original-stack-frames from "192.168.29.249".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['192.168.29.249'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+ GET /apple-touch-icon-precomposed.png [33m404[39m in 37ms[2m (next.js: -7.7ms, proxy.ts: 28ms, application-code: 16ms)[22m
+ GET /apple-touch-icon.png [33m404[39m in 37ms[2m (next.js: -3.5ms, proxy.ts: 31ms, application-code: 9ms)[22m
+ GET / [33m404[39m in 36ms[2m (next.js: -2.8ms, proxy.ts: 34ms, application-code: 5ms)[22m
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+ GET / [33m404[39m in 17ms[2m (next.js: -8.2ms, proxy.ts: 16ms, application-code: 10ms)[22m
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[36m[browser][39m [31mUncaught Error: ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+
+[39m
+[36m[browser][39m ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy 
+[36m[browser][39m ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy 
+[36m[browser][39m ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy 
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[36m[browser][39m ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy 
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+ GET / [33m404[39m in 20ms[2m (next.js: -6.7ms, proxy.ts: 16ms, application-code: 11ms)[22m
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+ GET /apple-touch-icon-precomposed.png [33m404[39m in 25ms[2m (next.js: -8.1ms, proxy.ts: 14ms, application-code: 19ms)[22m
+ GET /apple-touch-icon.png [33m404[39m in 25ms[2m (next.js: -6.8ms, proxy.ts: 22ms, application-code: 10ms)[22m
+[36m[browser][39m ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy 
+[36m[browser][39m ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy 
+[37m[1m [22m[39m Reload env: .env
+[31m[1m⨯[22m[39m [Error: The Proxy file "/proxy" must export a function named `proxy` or a default function.]
+[36m[browser][39m ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy 
+ GET / [33m404[39m in 125ms[2m (next.js: -8.4ms, proxy.ts: 120ms, application-code: 14ms)[22m
+[36m[browser][39m [31mUncaught Error: ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+
+[39m
+[36m[browser][39m ./proxy.ts
+Error: Proxy is missing expected function export name
+This function is what Next.js runs for every request handled by this proxy (previously called middleware).
+
+Why this happens:
+- You are migrating from `middleware` to `proxy`, but haven't updated the exported function.
+- The file exists but doesn't export a function.
+- The export is not a function (e.g., an object or constant).
+- There's a syntax error preventing the export from being recognized.
+
+To fix it:
+- Ensure this file has either a default or "proxy" function export.
+
+Learn more: https://nextjs.org/docs/messages/middleware-to-proxy 
+Attention: Clerk collects telemetry data from its SDKs when connected to development instances.
+The data collected is used to inform Clerk's product roadmap.
+To learn more, including how to opt-out from the telemetry program, visit: https://clerk.com/docs/telemetry.
+
+[32m[1m✓[22m[39m Compiled in 654ms
+ GET / [32m200[39m in 92ms[2m (next.js: 43ms, proxy.ts: 2ms, application-code: 46ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET / [32m200[39m in 50ms[2m (next.js: 18ms, proxy.ts: 4ms, application-code: 28ms)[22m
+[33m[1m⚠[22m[39m The "middleware" file convention is deprecated. Please use "proxy" instead.
+
+  To migrate automatically, run:
+  npx @next/codemod@canary middleware-to-proxy .
+
+  Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[32m[1m✓[22m[39m Compiled in 176ms
+ GET / [32m200[39m in 89ms[2m (next.js: 3ms, proxy.ts: 71ms, application-code: 15ms)[22m
+ GET / [32m200[39m in 39ms[2m (next.js: 4ms, proxy.ts: 7ms, application-code: 28ms)[22m
+ GET / [32m200[39m in 56ms[2m (next.js: 15ms, proxy.ts: 14ms, application-code: 27ms)[22m
+[31m[1m⨯[22m[39m unhandledRejection: Error: Both middleware file "./middleware.ts" and proxy file "./proxy.ts" are detected. Please use "./proxy.ts" only. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+    at [3mignore-listed frames[23m
+[32m[1m✓[22m[39m Compiled in 18ms
+ GET / [32m200[39m in 52ms[2m (next.js: 8ms, proxy.ts: 31ms, application-code: 13ms)[22m
+ GET / [32m200[39m in 38ms[2m (next.js: 3ms, proxy.ts: 7ms, application-code: 27ms)[22m
+^C[?25h
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hcclesa art   a   eart[?2004l
+zsh: command not found: cleart
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hcclr ear[?2004l
+[3J[H[2J[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun run dev[?2004l
+[0m[2m[35m$[0m [2m[1mnext dev[0m
+[1m[38;2;173;127;168m▲ Next.js 16.4.6[39m[22m (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.249:3000
+- Environments: .env
+[32m[1m✓[22m[39m Ready in 146ms
+[32m[1m✓[22m[39m Running next.config.ts took 14ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  [1m✓[22m agentFeedback
+
+[33m[1m⚠[22m[39m Blocked cross-origin request to Next.js dev resource /_next/hmr from "192.168.29.249".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['192.168.29.249'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+Attention: Clerk collects telemetry data from its SDKs when connected to development instances.
+The data collected is used to inform Clerk's product roadmap.
+To learn more, including how to opt-out from the telemetry program, visit: https://clerk.com/docs/telemetry.
+
+ GET / [32m200[39m in 519ms[2m (next.js: 276ms, proxy.ts: 95ms, application-code: 148ms)[22m
+ GET / [32m200[39m in 30ms[2m (next.js: 5ms, proxy.ts: 6ms, application-code: 19ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET /sign-in [32m200[39m in 360ms[2m (next.js: 168ms, proxy.ts: 10ms, generate-params: 163ms, application-code: 18ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET /sign-in/SignIn_clerk_catchall_check_1795850474365 [32m200[39m in 53ms[2m (next.js: 10ms, proxy.ts: 7ms, generate-params: 3ms, application-code: 34ms)[22m
+ GET / [32m200[39m in 48ms[2m (next.js: 6ms, proxy.ts: 8ms, application-code: 34ms)[22m
+ GET /sign-in/sso-callback?sign_in_force_redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 47ms[2m (next.js: 5ms, proxy.ts: 8ms, generate-params: 2ms, application-code: 31ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET /sign-in/sso-callback/SignIn_clerk_catchall_check_1795850501711 [32m200[39m in 39ms[2m (next.js: 3ms, proxy.ts: 6ms, generate-params: 1.6ms, application-code: 28ms)[22m
+ POST /sign-in/sso-callback?sign_in_force_redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 24ms[2m (next.js: 2ms, proxy.ts: 5ms, generate-params: 1.2ms, application-code: 16ms)[22m
+  └─ ƒ invalidateCacheAction() in 2ms [2mnode_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js[22m
+ GET / [32m200[39m in 292ms[2m (next.js: 9ms, proxy.ts: 265ms, application-code: 19ms)[22m
+ GET / [32m200[39m in 17ms[2m (next.js: 1.9ms, proxy.ts: 6ms, application-code: 9ms)[22m
+ GET / [32m200[39m in 40ms[2m (next.js: 4ms, proxy.ts: 8ms, application-code: 28ms)[22m
+ GET /sign-in [32m200[39m in 62ms[2m (next.js: 13ms, proxy.ts: 13ms, generate-params: 3ms, application-code: 34ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET /sign-in/SignIn_clerk_catchall_check_1795850564478 [32m200[39m in 48ms[2m (next.js: 4ms, proxy.ts: 9ms, generate-params: 2ms, application-code: 33ms)[22m
+ GET / [32m200[39m in 23ms[2m (next.js: 4ms, proxy.ts: 5ms, application-code: 14ms)[22m
+ GET / [32m200[39m in 37ms[2m (next.js: 3ms, proxy.ts: 6ms, application-code: 28ms)[22m
+ GET / [32m200[39m in 19ms[2m (next.js: 1.4ms, proxy.ts: 4ms, application-code: 14ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET / [32m200[39m in 42ms[2m (next.js: 5ms, proxy.ts: 9ms, application-code: 28ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET / [32m200[39m in 41ms[2m (next.js: 4ms, proxy.ts: 9ms, application-code: 28ms)[22m
+ GET / [32m200[39m in 31ms[2m (next.js: 2.0ms, proxy.ts: 5ms, application-code: 24ms)[22m
+ GET / [32m200[39m in 26ms[2m (next.js: 2ms, proxy.ts: 4ms, application-code: 20ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+^C[?25h
+[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hccleatr  t r[?2004l
+[3J[H[2J[1m[7m%[27m[1m[0m                                                               [0m[27m[24m[J(base) amanverma@Amans-MacBook-Air chai-gpt % [K[?2004hbbun run dev[?2004l
+[0m[2m[35m$[0m [2m[1mnext dev[0m
+[1m[38;2;173;127;168m▲ Next.js 16.4.6[39m[22m (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.249:3000
+- Environments: .env
+[32m[1m✓[22m[39m Ready in 178ms
+[32m[1m✓[22m[39m Running next.config.ts took 16ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  [1m✓[22m agentFeedback
+
+[33m[1m⚠[22m[39m Blocked cross-origin request to Next.js dev resource /_next/hmr from "192.168.29.249".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['192.168.29.249'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+Attention: Clerk collects telemetry data from its SDKs when connected to development instances.
+The data collected is used to inform Clerk's product roadmap.
+To learn more, including how to opt-out from the telemetry program, visit: https://clerk.com/docs/telemetry.
+
+ GET / [32m200[39m in 1130ms[2m (next.js: 318ms, proxy.ts: 679ms, application-code: 133ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET / [32m200[39m in 47ms[2m (next.js: 12ms, proxy.ts: 9ms, application-code: 25ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET / [32m200[39m in 39ms[2m (next.js: 3ms, proxy.ts: 10ms, application-code: 26ms)[22m
+ GET /sign-in [32m200[39m in 390ms[2m (next.js: 162ms, proxy.ts: 9ms, generate-params: 202ms, application-code: 17ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET /sign-in/SignIn_clerk_catchall_check_1795850618516 [32m200[39m in 63ms[2m (next.js: 12ms, proxy.ts: 10ms, generate-params: 2ms, application-code: 39ms)[22m
+ GET / [32m200[39m in 69ms[2m (next.js: 3ms, proxy.ts: 45ms, application-code: 21ms)[22m
+ GET / [32m200[39m in 194ms[2m (next.js: 171ms, proxy.ts: 7ms, application-code: 15ms)[22m
+ GET / [32m200[39m in 44ms[2m (next.js: 5ms, proxy.ts: 7ms, application-code: 32ms)[22m
+ GET / [32m200[39m in 42ms[2m (next.js: 7ms, proxy.ts: 9ms, application-code: 27ms)[22m
+ GET / [32m200[39m in 38ms[2m (next.js: 4ms, proxy.ts: 6ms, application-code: 28ms)[22m
+ GET / [32m200[39m in 29ms[2m (next.js: 5ms, proxy.ts: 4ms, application-code: 20ms)[22m
+ GET / [32m200[39m in 35ms[2m (next.js: 4ms, proxy.ts: 5ms, application-code: 26ms)[22m
+ GET / [32m200[39m in 43ms[2m (next.js: 5ms, proxy.ts: 6ms, application-code: 32ms)[22m
+ GET / [32m200[39m in 42ms[2m (next.js: 6ms, proxy.ts: 6ms, application-code: 30ms)[22m
+ GET / [32m200[39m in 41ms[2m (next.js: 6ms, proxy.ts: 5ms, application-code: 29ms)[22m
+ GET / [32m200[39m in 37ms[2m (next.js: 5ms, proxy.ts: 5ms, application-code: 27ms)[22m
+ GET / [32m200[39m in 43ms[2m (next.js: 6ms, proxy.ts: 7ms, application-code: 29ms)[22m
+ GET / [32m200[39m in 30ms[2m (next.js: 5ms, proxy.ts: 7ms, application-code: 19ms)[22m
+ GET / [32m200[39m in 41ms[2m (next.js: 10ms, proxy.ts: 11ms, application-code: 21ms)[22m
+ GET / [32m200[39m in 44ms[2m (next.js: 14ms, proxy.ts: 8ms, application-code: 22ms)[22m
+[37m[1m [22m[39m Reload env: .env
+[33m[1m⚠[22m[39m Fast Refresh had to perform a full reload when ./node_modules/@clerk/nextjs/dist/esm/server/constants.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[32m[1m✓[22m[39m Compiled in 116ms
+ GET / [32m200[39m in 721ms[2m (next.js: 80ms, proxy.ts: 516ms, application-code: 125ms)[22m
+ GET / [32m200[39m in 611ms[2m (next.js: 67ms, proxy.ts: 406ms, application-code: 138ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+[32m[1m✓[22m[39m Compiled in 19ms
+Clerk - DEPRECATION WARNING: "createRouteMatcher" is deprecated and will be removed in the next major release.
+Use resource-based auth checks instead. Move auth checks into each page, layout, API route, or Server Function that accesses protected data. Middleware-based auth checks rely on path matching, which can diverge from how Next.js routes requests and leave protected resources reachable. For a migration guide, see: https://clerk.com/docs/guides/development/upgrading/upgrade-guides/migrate-from-create-route-matcher
+ POST / [32m200[39m in 368ms[2m (next.js: 21ms, proxy.ts: 329ms, application-code: 19ms)[22m
+  └─ ƒ invalidateCacheAction() in 4ms [2mnode_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [34m307[39m in 42ms[2m (proxy.ts: 5ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 26ms[2m (next.js: 3ms, proxy.ts: 4ms, generate-params: 3ms, application-code: 15ms)[22m
+ GET /sign-in/SignIn_clerk_catchall_check_1795851324491 [32m200[39m in 51ms[2m (next.js: 10ms, proxy.ts: 5ms, generate-params: 0.0ms, application-code: 36ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 52ms[2m (next.js: 3ms, proxy.ts: 5ms, generate-params: 0.0ms, application-code: 44ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 50ms[2m (next.js: 5ms, proxy.ts: 8ms, generate-params: 3ms, application-code: 34ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET /sign-in/SignIn_clerk_catchall_check_1795851331086 [32m200[39m in 45ms[2m (next.js: 3ms, proxy.ts: 7ms, generate-params: 2ms, application-code: 32ms)[22m
+ GET / [32m200[39m in 29ms[2m (next.js: 3ms, proxy.ts: 5ms, application-code: 21ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ POST / [32m200[39m in 32ms[2m (next.js: 3ms, proxy.ts: 8ms, application-code: 22ms)[22m
+  └─ ƒ invalidateCacheAction() in 4ms [2mnode_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [34m307[39m in 8ms[2m (proxy.ts: 5ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 29ms[2m (next.js: 3ms, proxy.ts: 4ms, generate-params: 2ms, application-code: 19ms)[22m
+ GET /sign-in/SignIn_clerk_catchall_check_1795851356110 [32m200[39m in 46ms[2m (next.js: 4ms, proxy.ts: 4ms, generate-params: 0.0ms, application-code: 38ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 46ms[2m (next.js: 6ms, proxy.ts: 4ms, generate-params: 0.0ms, application-code: 36ms)[22m
+ GET / [32m200[39m in 31ms[2m (next.js: 3ms, proxy.ts: 6ms, application-code: 23ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET / [32m200[39m in 43ms[2m (next.js: 4ms, proxy.ts: 10ms, application-code: 30ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ POST / [32m200[39m in 17ms[2m (next.js: 1.6ms, proxy.ts: 5ms, application-code: 11ms)[22m
+  └─ ƒ invalidateCacheAction() in 1ms [2mnode_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [34m307[39m in 10ms[2m (proxy.ts: 5ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 31ms[2m (next.js: 4ms, proxy.ts: 4ms, generate-params: 3ms, application-code: 21ms)[22m
+ GET /sign-in/SignIn_clerk_catchall_check_1795851382887 [32m200[39m in 54ms[2m (next.js: 3ms, proxy.ts: 4ms, generate-params: 0.0ms, application-code: 47ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 54ms[2m (next.js: 33ms, proxy.ts: 4ms, generate-params: 0.0ms, application-code: 17ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2F192.168.29.249%3A3000%2Fsign-in%3Fredirect_url%3Dhttp%253A%252F%252F192.168.29.249%253A3000%252Fsign-in%253Fredirect_url%253Dhttp%25253A%25252F%25252F192.168.29.249%25253A3000%25252Fsign-in%25253Fredirect_url%25253Dhttp%2525253A%2525252F%2525252F192.168.29.249%2525253A3000%2525252Fsign-in%2525253Fredirect_url%2525253Dhttp%252525253A%252525252F%252525252F192.168.29.249%252525253A3000%252525252Fsign-in%252525253Fredirect_url%252525253Dhttp%25252525253A%25252525252F%25252525252F192.168.29.249%25252525253A3000%25252525252Fsign-in%25252525253Fredirect_url%25252525253Dhttp%2525252525253A%2525252525252F%2525252525252F192.168.29.249%2525252525253A3000%2525252525252Fsign-in%2525252525253Fredirect_url%2525252525253Dhttp%252525252525253A%252525252525252F%252525252525252F192.168.29.249%252525252525253A3000%252525252525252Fsign-in%252525252525253Fredirect_url%252525252525253Dhttp%25252525252525253A%25252525252525252F%25252525252525252F192.168.29.249%25252525252525253A3000%25252525252525252Fsign-in%25252525252525253Fredirect_url%25252525252525253Dhttp%2525252525252525253A%2525252525252525252F%2525252525252525252F192.168.29.249%2525252525252525253A3000%2525252525252525252Fsign-in%2525252525252525253Fredirect_url%2525252525252525253Dhttp%252525252525252525253A%252525252525252525252F%252525252525252525252F192.168.29.249%252525252525252525253A3000%252525252525252525252Fsign-in%252525252525252525253Fredirect_url%252525252525252525253Dhttp%25252525252525252525253A%25252525252525252525252F%25252525252525252525252F192.168.29.249%25252525252525252525253A3000%25252525252525252525252Fsign-in%25252525252525252525253Fredirect_url%25252525252525252525253Dhttp%2525252525252525252525253A%2525252525252525252525252F%2525252525252525252525252F192.168.29.249%2525252525252525252525253A3000%2525252525252525252525252Fsign-in%2525252525252525252525253Fredirect_url%2525252525252525252525253Dhttp%252525252525252525252525253A%252525252525252525252525252F%252525252525252525252525252F192.168.29.249%252525252525252525252525253A3000%252525252525252525252525252Fsign-in%252525252525252525252525253Fredirect_url%252525252525252525252525253Dhttp%25252525252525252525252525253A%25252525252525252525252525252F%25252525252525252525252525252F192.168.29.249%25252525252525252525252525253A3000%25252525252525252525252525252Fsign-in%25252525252525252525252525253Fredirect_url%25252525252525252525252525253Dhttp%2525252525252525252525252525253A%2525252525252525252525252525252F%2525252525252525252525252525252F192.168.29.249%2525252525252525252525252525253A3000%2525252525252525252525252525252Fsign-in%2525252525252525252525252525253Fredirect_url%2525252525252525252525252525253Dhttp%252525252525252525252525252525253A%252525252525252525252525252525252F%252525252525252525252525252525252F192.168.29.249%252525252525252525252525252525253A3000%252525252525252525252525252525252Fsign-in%252525252525252525252525252525253Fredirect_url%252525252525252525252525252525253Dhttp%25252525252525252525252525252525253A%25252525252525252525252525252525252F%25252525252525252525252525252525252F192.168.29.249%25252525252525252525252525252525253A3000%25252525252525252525252525252525252Fsign-in%25252525252525252525252525252525253Fredirect_url%25252525252525252525252525252525253Dhttp%2525252525252525252525252525252525253A%2525252525252525252525252525252525252F%2525252525252525252525252525252525252F192.168.29.249%2525252525252525252525252525252525253A3000%2525252525252525252525252525252525252Fsign-in%2525252525252525252525252525252525253Fredirect_url%2525252525252525252525252525252525253Dhttp%252525252525252525252525252525252525253A%252525252525252525252525252525252525252F%252525252525252525252525252525252525252F192.168.29.249%252525252525252525252525252525252525253A3000%252525252525252525252525252525252525252F [32m200[39m in 61ms[2m (next.js: 10ms, proxy.ts: 19ms, generate-params: 3ms, application-code: 30ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2Flocalhost%3A3000%2F [32m200[39m in 94ms[2m (next.js: 29ms, proxy.ts: 27ms, generate-params: 3ms, application-code: 34ms)[22m
+[36m[browser][39m [33mClerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview[39m [2m(https://glorious-mammal-1477.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)[22m
+ GET /sign-in/SignIn_clerk_catchall_check_1795871515500 [32m200[39m in 39ms[2m (next.js: 3ms, proxy.ts: 5ms, generate-params: 2ms, application-code: 29ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2F192.168.29.249%3A3000%2Fsign-in%3Fredirect_url%3Dhttp%253A%252F%252F192.168.29.249%253A3000%252Fsign-in%253Fredirect_url%253Dhttp%25253A%25252F%25252F192.168.29.249%25253A3000%25252Fsign-in%25253Fredirect_url%25253Dhttp%2525253A%2525252F%2525252F192.168.29.249%2525253A3000%2525252Fsign-in%2525253Fredirect_url%2525253Dhttp%252525253A%252525252F%252525252F192.168.29.249%252525253A3000%252525252Fsign-in%252525253Fredirect_url%252525253Dhttp%25252525253A%25252525252F%25252525252F192.168.29.249%25252525253A3000%25252525252Fsign-in%25252525253Fredirect_url%25252525253Dhttp%2525252525253A%2525252525252F%2525252525252F192.168.29.249%2525252525253A3000%2525252525252Fsign-in%2525252525253Fredirect_url%2525252525253Dhttp%252525252525253A%252525252525252F%252525252525252F192.168.29.249%252525252525253A3000%252525252525252Fsign-in%252525252525253Fredirect_url%252525252525253Dhttp%25252525252525253A%25252525252525252F%25252525252525252F192.168.29.249%25252525252525253A3000%25252525252525252Fsign-in%25252525252525253Fredirect_url%25252525252525253Dhttp%2525252525252525253A%2525252525252525252F%2525252525252525252F192.168.29.249%2525252525252525253A3000%2525252525252525252Fsign-in%2525252525252525253Fredirect_url%2525252525252525253Dhttp%252525252525252525253A%252525252525252525252F%252525252525252525252F192.168.29.249%252525252525252525253A3000%252525252525252525252Fsign-in%252525252525252525253Fredirect_url%252525252525252525253Dhttp%25252525252525252525253A%25252525252525252525252F%25252525252525252525252F192.168.29.249%25252525252525252525253A3000%25252525252525252525252Fsign-in%25252525252525252525253Fredirect_url%25252525252525252525253Dhttp%2525252525252525252525253A%2525252525252525252525252F%2525252525252525252525252F192.168.29.249%2525252525252525252525253A3000%2525252525252525252525252Fsign-in%2525252525252525252525253Fredirect_url%2525252525252525252525253Dhttp%252525252525252525252525253A%252525252525252525252525252F%252525252525252525252525252F192.168.29.249%252525252525252525252525253A3000%252525252525252525252525252Fsign-in%252525252525252525252525253Fredirect_url%252525252525252525252525253Dhttp%25252525252525252525252525253A%25252525252525252525252525252F%25252525252525252525252525252F192.168.29.249%25252525252525252525252525253A3000%25252525252525252525252525252Fsign-in%25252525252525252525252525253Fredirect_url%25252525252525252525252525253Dhttp%2525252525252525252525252525253A%2525252525252525252525252525252F%2525252525252525252525252525252F192.168.29.249%2525252525252525252525252525253A3000%2525252525252525252525252525252Fsign-in%2525252525252525252525252525253Fredirect_url%2525252525252525252525252525253Dhttp%252525252525252525252525252525253A%252525252525252525252525252525252F%252525252525252525252525252525252F192.168.29.249%252525252525252525252525252525253A3000%252525252525252525252525252525252Fsign-in%252525252525252525252525252525253Fredirect_url%252525252525252525252525252525253Dhttp%25252525252525252525252525252525253A%25252525252525252525252525252525252F%25252525252525252525252525252525252F192.168.29.249%25252525252525252525252525252525253A3000%25252525252525252525252525252525252Fsign-in%25252525252525252525252525252525253Fredirect_url%25252525252525252525252525252525253Dhttp%2525252525252525252525252525252525253A%2525252525252525252525252525252525252F%2525252525252525252525252525252525252F192.168.29.249%2525252525252525252525252525252525253A3000%2525252525252525252525252525252525252Fsign-in%2525252525252525252525252525252525253Fredirect_url%2525252525252525252525252525252525253Dhttp%252525252525252525252525252525252525253A%252525252525252525252525252525252525252F%252525252525252525252525252525252525252F192.168.29.249%252525252525252525252525252525252525253A3000%252525252525252525252525252525252525252F [32m200[39m in 41ms[2m (next.js: 5ms, proxy.ts: 6ms, generate-params: 3ms, application-code: 27ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2F192.168.29.249%3A3000%2Fsign-in%3Fredirect_url%3Dhttp%253A%252F%252F192.168.29.249%253A3000%252Fsign-in%253Fredirect_url%253Dhttp%25253A%25252F%25252F192.168.29.249%25253A3000%25252Fsign-in%25253Fredirect_url%25253Dhttp%2525253A%2525252F%2525252F192.168.29.249%2525253A3000%2525252Fsign-in%2525253Fredirect_url%2525253Dhttp%252525253A%252525252F%252525252F192.168.29.249%252525253A3000%252525252Fsign-in%252525253Fredirect_url%252525253Dhttp%25252525253A%25252525252F%25252525252F192.168.29.249%25252525253A3000%25252525252Fsign-in%25252525253Fredirect_url%25252525253Dhttp%2525252525253A%2525252525252F%2525252525252F192.168.29.249%2525252525253A3000%2525252525252Fsign-in%2525252525253Fredirect_url%2525252525253Dhttp%252525252525253A%252525252525252F%252525252525252F192.168.29.249%252525252525253A3000%252525252525252Fsign-in%252525252525253Fredirect_url%252525252525253Dhttp%25252525252525253A%25252525252525252F%25252525252525252F192.168.29.249%25252525252525253A3000%25252525252525252Fsign-in%25252525252525253Fredirect_url%25252525252525253Dhttp%2525252525252525253A%2525252525252525252F%2525252525252525252F192.168.29.249%2525252525252525253A3000%2525252525252525252Fsign-in%2525252525252525253Fredirect_url%2525252525252525253Dhttp%252525252525252525253A%252525252525252525252F%252525252525252525252F192.168.29.249%252525252525252525253A3000%252525252525252525252Fsign-in%252525252525252525253Fredirect_url%252525252525252525253Dhttp%25252525252525252525253A%25252525252525252525252F%25252525252525252525252F192.168.29.249%25252525252525252525253A3000%25252525252525252525252Fsign-in%25252525252525252525253Fredirect_url%25252525252525252525253Dhttp%2525252525252525252525253A%2525252525252525252525252F%2525252525252525252525252F192.168.29.249%2525252525252525252525253A3000%2525252525252525252525252Fsign-in%2525252525252525252525253Fredirect_url%2525252525252525252525253Dhttp%252525252525252525252525253A%252525252525252525252525252F%252525252525252525252525252F192.168.29.249%252525252525252525252525253A3000%252525252525252525252525252Fsign-in%252525252525252525252525253Fredirect_url%252525252525252525252525253Dhttp%25252525252525252525252525253A%25252525252525252525252525252F%25252525252525252525252525252F192.168.29.249%25252525252525252525252525253A3000%25252525252525252525252525252Fsign-in%25252525252525252525252525253Fredirect_url%25252525252525252525252525253Dhttp%2525252525252525252525252525253A%2525252525252525252525252525252F%2525252525252525252525252525252F192.168.29.249%2525252525252525252525252525253A3000%2525252525252525252525252525252Fsign-in%2525252525252525252525252525253Fredirect_url%2525252525252525252525252525253Dhttp%252525252525252525252525252525253A%252525252525252525252525252525252F%252525252525252525252525252525252F192.168.29.249%252525252525252525252525252525253A3000%252525252525252525252525252525252Fsign-in%252525252525252525252525252525253Fredirect_url%252525252525252525252525252525253Dhttp%25252525252525252525252525252525253A%25252525252525252525252525252525252F%25252525252525252525252525252525252F192.168.29.249%25252525252525252525252525252525253A3000%25252525252525252525252525252525252Fsign-in%25252525252525252525252525252525253Fredirect_url%25252525252525252525252525252525253Dhttp%2525252525252525252525252525252525253A%2525252525252525252525252525252525252F%2525252525252525252525252525252525252F192.168.29.249%2525252525252525252525252525252525253A3000%2525252525252525252525252525252525252Fsign-in%2525252525252525252525252525252525253Fredirect_url%2525252525252525252525252525252525253Dhttp%252525252525252525252525252525252525253A%252525252525252525252525252525252525252F%252525252525252525252525252525252525252F192.168.29.249%252525252525252525252525252525252525253A3000%252525252525252525252525252525252525252F [32m200[39m in 62ms[2m (next.js: 12ms, proxy.ts: 13ms, generate-params: 4ms, application-code: 33ms)[22m
+ GET /sign-in?redirect_url=http%3A%2F%2F192.168.29.249%3A3000%2Fsign-in%3Fredirect_url%3Dhttp%253A%252F%252F192.168.29.249%253A3000%252Fsign-in%253Fredirect_url%253Dhttp%25253A%25252F%25252F192.168.29.249%25253A3000%25252Fsign-in%25253Fredirect_url%25253Dhttp%2525253A%2525252F%2525252F192.168.29.249%2525253A3000%2525252Fsign-in%2525253Fredirect_url%2525253Dhttp%252525253A%252525252F%252525252F192.168.29.249%252525253A3000%252525252Fsign-in%252525253Fredirect_url%252525253Dhttp%25252525253A%25252525252F%25252525252F192.168.29.249%25252525253A3000%25252525252Fsign-in%25252525253Fredirect_url%25252525253Dhttp%2525252525253A%2525252525252F%2525252525252F192.168.29.249%2525252525253A3000%2525252525252Fsign-in%2525252525253Fredirect_url%2525252525253Dhttp%252525252525253A%252525252525252F%252525252525252F192.168.29.249%252525252525253A3000%252525252525252Fsign-in%252525252525253Fredirect_url%252525252525253Dhttp%25252525252525253A%25252525252525252F%25252525252525252F192.168.29.249%25252525252525253A3000%25252525252525252Fsign-in%25252525252525253Fredirect_url%25252525252525253Dhttp%2525252525252525253A%2525252525252525252F%2525252525252525252F192.168.29.249%2525252525252525253A3000%2525252525252525252Fsign-in%2525252525252525253Fredirect_url%2525252525252525253Dhttp%252525252525252525253A%252525252525252525252F%252525252525252525252F192.168.29.249%252525252525252525253A3000%252525252525252525252Fsign-in%252525252525252525253Fredirect_url%252525252525252525253Dhttp%25252525252525252525253A%25252525252525252525252F%25252525252525252525252F192.168.29.249%25252525252525252525253A3000%25252525252525252525252Fsign-in%25252525252525252525253Fredirect_url%25252525252525252525253Dhttp%2525252525252525252525253A%2525252525252525252525252F%2525252525252525252525252F192.168.29.249%2525252525252525252525253A3000%2525252525252525252525252Fsign-in%2525252525252525252525253Fredirect_url%2525252525252525252525253Dhttp%252525252525252525252525253A%252525252525252525252525252F%252525252525252525252525252F192.168.29.249%252525252525252525252525253A3000%252525252525252525252525252Fsign-in%252525252525252525252525253Fredirect_url%252525252525252525252525253Dhttp%25252525252525252525252525253A%25252525252525252525252525252F%25252525252525252525252525252F192.168.29.249%25252525252525252525252525253A3000%25252525252525252525252525252Fsign-in%25252525252525252525252525253Fredirect_url%25252525252525252525252525253Dhttp%2525252525252525252525252525253A%2525252525252525252525252525252F%2525252525252525252525252525252F192.168.29.249%2525252525252525252525252525253A3000%2525252525252525252525252525252Fsign-in%2525252525252525252525252525253Fredirect_url%2525252525252525252525252525253Dhttp%252525252525252525252525252525253A%252525252525252525252525252525252F%252525252525252525252525252525252F192.168.29.249%252525252525252525252525252525253A3000%252525252525252525252525252525252Fsign-in%252525252525252525252525252525253Fredirect_url%252525252525252525252525252525253Dhttp%25252525252525252525252525252525253A%25252525252525252525252525252525252F%25252525252525252525252525252525252F192.168.29.249%25252525252525252525252525252525253A3000%25252525252525252525252525252525252Fsign-in%25252525252525252525252525252525253Fredirect_url%25252525252525252525252525252525253Dhttp%2525252525252525252525252525252525253A%2525252525252525252525252525252525252F%2525252525252525252525252525252525252F192.168.29.249%2525252525252525252525252525252525253A3000%2525252525252525252525252525252525252Fsign-in%2525252525252525252525252525252525253Fredirect_url%2525252525252525252525252525252525253Dhttp%252525252525252525252525252525252525253A%252525252525252525252525252525252525252F%252525252525252525252525252525252525252F192.168.29.249%252525252525252525252525252525252525253A3000%252525252525252525252525252525252525252F [32m200[39m in 44ms[2m (next.js: 6ms, proxy.ts: 7ms, generate-params: 2ms, application-code: 29ms)[22m
