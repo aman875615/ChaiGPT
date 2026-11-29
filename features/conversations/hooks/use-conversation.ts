@@ -37,17 +37,22 @@ export function useCreateConversation() {
     });
 }
 
+type UpdateConversationParams = {
+    id: string;
+    data?: Partial<Pick<ConversationAction, "title" | "isPinned" | "isArchived">>;
+    title?: string;
+    isPinned?: boolean;
+    isArchived?: boolean;
+};
+
 export function useUpdateConversation() {
     const queryClient = useQueryClient();
 
     return useMutation({
-        mutationFn: ({
-            id,
-            data,
-        }: {
-            id: string;
-            data: Partial<Pick<ConversationAction, "title" | "isPinned" | "isArchived">>;
-        }) => updateConversation(id, data),
+        mutationFn: ({ id, data, ...rest }: UpdateConversationParams) => {
+            const updatePayload = data ?? rest;
+            return updateConversation(id, updatePayload);
+        },
         onSuccess: () => {
             void queryClient.invalidateQueries({ queryKey: queryKeys.conversations.all });
             toast.success("Conversation updated");

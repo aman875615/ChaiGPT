@@ -90,7 +90,7 @@ export async function createMessage(conversationId: string, content: string): Pr
         },
     });
 
-    revalidatePath(`/chat/${conversationId}`);
+    revalidatePath(`/c/${conversationId}`);
     return message;
 }
 
@@ -133,7 +133,7 @@ export async function updateMessage(messageId: string, update: Partial<Pick<Mess
         },
     });
 
-    revalidatePath(`/chat/${existing.conversationId}`);
+    revalidatePath(`/c/${existing.conversationId}`);
     return message;
 }
 
@@ -158,6 +158,6 @@ export async function deleteMessage(messageId: string): Promise<{ id: string; co
         },
     });
 
-    revalidatePath(`/chat/${existing.conversationId}`);
+    revalidatePath(`/c/${existing.conversationId}`);
     return { id: messageId, conversationId: existing.conversationId };
 }
