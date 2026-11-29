@@ -32,7 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         "font-sans", inter.variable)}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col">
+      <body className="h-full min-h-svh flex flex-col overflow-hidden">
         <ClerkProvider>
           <QueryProvider>
             <ThemeProvider

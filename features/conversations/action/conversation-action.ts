@@ -90,3 +90,9 @@ async function assertOwnsConversation(userId: string, conversationId: string) {
 
     return conversation;
 }
+
+export async function getConversation(conversationId: string): Promise<ConversationAction | null> {
+    const user = await requireUser();
+
+    return assertOwnsConversation(user.id, conversationId);
+}

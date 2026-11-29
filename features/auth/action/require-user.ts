@@ -2,6 +2,7 @@
 
 import { prisma } from "@/lib/prisma";
 import { auth } from "@clerk/nextjs/server";
+import { onBoard } from "./onboard";
 
 export async function requireUser() {
     const { userId } = await auth();
@@ -10,14 +11,14 @@ export async function requireUser() {
         throw new Error("Unauthorized request");
     }
 
-    const user = await prisma.user.findUnique({
+    let user = await prisma.user.findUnique({
         where: {
             clerkId: userId,
         },
     });
 
     if (!user) {
-        throw new Error("User not found in database");
+        user = await onBoard();
     }
 
     return user;

@@ -1,6 +1,7 @@
 import { onBoard } from "@/features/auth/action/onboard";
 import { auth } from "@clerk/nextjs/server";
 import React from "react";
+import { ChatShell } from "@/features/components/chat-shell";
 
 const RootGrouplayout = async ({ children, }: {
     children: React.ReactNode;
@@ -11,9 +12,9 @@ const RootGrouplayout = async ({ children, }: {
     await onBoard();
 
     return (
-        <div>
+        <ChatShell>
             {children}
-        </div>
+        </ChatShell>
     )
 }
 export default RootGrouplayout;
