@@ -4,6 +4,8 @@ import { requireUser } from "@/features/auth/action/require-user";
 import { prisma } from "@/lib/db";
 import { auth } from "@clerk/nextjs/server";
 import { convertToModelMessages, createIdGenerator, createUIMessageStream, createUIMessageStreamResponse, streamText, toUIMessageStream, type UIMessage } from "ai";
+export const maxDuration = 60;
+
 /**
  * POST /api/chat — Streams an AI assistant reply for a conversation.
  *
@@ -44,27 +46,36 @@ export async function POST(req: Request) {
         await saveChatMessages(id, [message]);
     }
 
-    const result = streamText({
-        model: getChatModel(conversation.model),
-        system: conversation.systemPrompt ?? "You are ChaiGpt , a helpful assistant. answer as short and concise as possible.",
-        messages: await convertToModelMessages(messages),
-    });
+    try {
+        const result = streamText({
+            model: getChatModel(conversation.model),
+            system: conversation.systemPrompt ?? "You are ChaiGpt , a helpful assistant. answer as short and concise as possible.",
+            messages: await convertToModelMessages(messages),
+        });
 
-    result.consumeStream();
+        result.consumeStream();
 
-    return createUIMessageStreamResponse({
-        stream: toUIMessageStream({
-            stream: result.stream,
-            originalMessages: messages,
-            generateMessageId: createIdGenerator({ prefix: "msg", size: 16 }),
-            onEnd: async ({ messages: finalMessages }) => {
-                try {
-                    await saveChatMessages(id, finalMessages, { updateTitle: false })
-                } catch (error) {
-                    console.error(error);
+        return createUIMessageStreamResponse({
+            stream: toUIMessageStream({
+                stream: result.stream,
+                originalMessages: messages,
+                generateMessageId: createIdGenerator({ prefix: "msg", size: 16 }),
+                onError: (error) => {
+                    console.error("AI stream error:", error);
+                    return error instanceof Error ? error.message : "Error streaming response from AI";
+                },
+                onEnd: async ({ messages: finalMessages }) => {
+                    try {
+                        await saveChatMessages(id, finalMessages, { updateTitle: false });
+                    } catch (error) {
+                        console.error("Save chat error:", error);
+                    }
                 }
-            }
-        })
-    })
+            })
+        });
+    } catch (error: any) {
+        console.error("Chat API error:", error);
+        return new Response(error?.message || "Failed to process chat", { status: 500 });
+    }
 
 }

@@ -1,23 +1,29 @@
-import { GoogleGenAI } from "@google/genai";
-import { google } from "@ai-sdk/google";
+import { createGroq } from "@ai-sdk/groq";
+import { generateText } from "ai";
 import dotenv from "dotenv";
 
 dotenv.config();
 
-const ai = new GoogleGenAI({
-    apiKey: process.env.GEMINI_API_KEY,
+const groqApiKey = process.env.GROQ_API_KEY || "";
+
+export const groqProvider = createGroq({
+    apiKey: groqApiKey,
 });
 
+const DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b";
+
 export function getChatModel(modelName?: string | null) {
-    const model = modelName || "gemini-2.5-flash";
-    return google(model);
+    // Use Groq model; fallback any empty or legacy Gemini model names to DEFAULT_GROQ_MODEL
+    const isLegacyGemini = !modelName || modelName.startsWith("gemini");
+    const model = isLegacyGemini ? DEFAULT_GROQ_MODEL : modelName;
+    return groqProvider(model);
 }
 
 export async function generateResponse(prompt: string) {
-    const response = await ai.models.generateContent({
-        model: "gemini-2.5-flash",
-        contents: prompt,
+    const { text } = await generateText({
+        model: groqProvider(DEFAULT_GROQ_MODEL),
+        prompt,
     });
 
-    return response.text;
+    return text;
 }
